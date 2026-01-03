@@ -1,0 +1,452 @@
+
+
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 20% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 15%;
+
+    --primary: 216 80% 22%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 43 77% 52%;
+    --secondary-foreground: 0 0% 10%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 220 20% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 216 80% 22%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+
+
+  .barlow-thin {
+    font-family: "Barlow", sans-serif;
+    font-weight: 100;
+    font-style: normal;
+  }
+  
+  .barlow-extralight {
+    font-family: "Barlow", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+  }
+  
+  .barlow-light {
+    font-family: "Barlow", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+  }
+  
+  .barlow-regular {
+    font-family: "Barlow", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  .barlow-medium {
+    font-family: "Barlow", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+  }
+  
+  .barlow-semibold {
+    font-family: "Barlow", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+  }
+  
+  .barlow-bold {
+    font-family: "Barlow", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+  }
+  
+  .barlow-extrabold {
+    font-family: "Barlow", sans-serif;
+    font-weight: 800;
+    font-style: normal;
+  }
+  
+  .barlow-black {
+    font-family: "Barlow", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+  }
+  
+  .barlow-thin-italic {
+    font-family: "Barlow", sans-serif;
+    font-weight: 100;
+    font-style: italic;
+  }
+  
+  .barlow-extralight-italic {
+    font-family: "Barlow", sans-serif;
+    font-weight: 200;
+    font-style: italic;
+  }
+  
+  .barlow-light-italic {
+    font-family: "Barlow", sans-serif;
+    font-weight: 300;
+    font-style: italic;
+  }
+  
+  .barlow-regular-italic {
+    font-family: "Barlow", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+  }
+  
+  .barlow-medium-italic {
+    font-family: "Barlow", sans-serif;
+    font-weight: 500;
+    font-style: italic;
+  }
+  
+  .barlow-semibold-italic {
+    font-family: "Barlow", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+  }
+  
+  .barlow-bold-italic {
+    font-family: "Barlow", sans-serif;
+    font-weight: 700;
+    font-style: italic;
+  }
+  
+  .barlow-extrabold-italic {
+    font-family: "Barlow", sans-serif;
+    font-weight: 800;
+    font-style: italic;
+  }
+  
+  .barlow-black-italic {
+    font-family: "Barlow", sans-serif;
+    font-weight: 900;
+    font-style: italic;
+  }
+
+  
+
+  
+  /* Barlow font */
+  @font-face {
+    font-family: 'Barlow';
+    src: url('https://applesocial.s3.amazonaws.com/assets/styles/fonts/sanfrancisco/sanfranciscodisplay-regular-webfont.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'Barlow';
+    src: url('https://applesocial.s3.amazonaws.com/assets/styles/fonts/sanfrancisco/sanfranciscodisplay-medium-webfont.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'Barlow';
+    src: url('https://applesocial.s3.amazonaws.com/assets/styles/fonts/sanfrancisco/sanfranciscodisplay-semibold-webfont.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: 'Barlow';
+    src: url('https://applesocial.s3.amazonaws.com/assets/styles/fonts/sanfrancisco/sanfranciscodisplay-bold-webfont.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20;
+  }
+
+  .heading-xl {
+    @apply font-display text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight;
+  }
+
+  .heading-lg {
+    @apply font-display text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight;
+  }
+
+  .heading-md {
+    @apply font-display text-2xl md:text-3xl font-semibold tracking-tight;
+  }
+
+  .heading-sm {
+    @apply font-display text-xl md:text-2xl font-semibold tracking-tight;
+  }
+
+  .subtitle {
+    @apply text-base md:text-lg text-muted-foreground font-medium;
+  }
+
+  .button-animation {
+    @apply relative overflow-hidden transition-all duration-300 
+    before:absolute before:top-0 before:left-0 before:w-full before:h-full 
+    before:bg-white/10 before:translate-x-[-100%] hover:before:translate-x-[100%] 
+    before:transition-transform before:duration-500;
+  }
+
+  .link-animation {
+    @apply relative before:absolute before:w-full before:h-[2px] before:-bottom-1 
+    before:left-0 before:bg-current before:origin-right before:scale-x-0 
+    hover:before:scale-x-100 hover:before:origin-left before:transition-transform 
+    before:duration-300 before:ease-in-out;
+  }
+
+  .card-highlight {
+    @apply bg-gradient-to-br from-white to-brand-lightBlue/80 
+    dark:from-gray-800 dark:to-gray-900 backdrop-blur-xs 
+    hover:shadow-lg transition-all duration-500;
+  }
+
+  .glassmorphism {
+    @apply bg-white/70 dark:bg-gray-900/70 backdrop-blur-md 
+    border border-white/20 dark:border-gray-800/30;
+  }
+}
+
+/* Custom animations */
+.animate-delay-100 {
+  animation-delay: 100ms;
+}
+
+.animate-delay-200 {
+  animation-delay: 200ms;
+}
+
+.animate-delay-300 {
+  animation-delay: 300ms;
+}
+
+.animate-delay-400 {
+  animation-delay: 400ms;
+}
+
+.animate-delay-500 {
+  animation-delay: 500ms;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.8s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Carousel styling */
+.carousel-slide {
+  transition: opacity 1s ease, transform 1.2s cubic-bezier(0.19, 1, 0.22, 1);
+}
+.navbar-scrolled
+{
+  background-color:#2a233c !important;
+}
+
+/* Sticky navbar effect */
+.navbar-scrolled {
+  @apply shadow-md bg-white/90 backdrop-blur-md dark:bg-gray-900/90;
+  transition: all 0.3s ease;
+}
+
+/* Service card hover effect */
+.service-card {
+  transition: transform 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Animated background gradient */
+.bg-animate {
+  background-size: 400% 400%;
+  animation: gradient 15s ease infinite;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* For WebKit browsers (Chrome, Safari) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+.bg-brand-navy
+{
+  background: linear-gradient(to bottom, #f7b03d, #f68123) !important;
+}
+.bg-brand-navy1
+{
+  background-color:#2a233c !important;
+}
+
+.bg-brand-darkBlue
+{
+background-color: #261e36 !important;
+}
+
+.hover\:text-brand-navy:hover
+{
+  color:#f7b03d !important;
+}
+.bg-dark 
+{
+  background: #000000 !important;
+}
+.bg-brand-lightBlue
+{
+  background-color:#261e36 !important;
+  color:#ffffff !important;
+}
+.text-brand-navy
+{
+  color: #f1f1f1 !important;
+}
+.bg-brand-lightBlue\/50 {
+  background-color: #261e36 !important;
+}
+.bg-blue01
+{
+  background-color: #261e36 !important;
+}
+.mb-2
+{
+  margin:30px 0;
+}
+.max-w-2xl
+{
+  max-width:80rem !important;
+}
+.bg-calci
+{
+  background-image: url(../public/images/bg_calsi.png);
+  background-size: cover 100%;
+  background-repeat: no-repeat;
+}
+.bg-primary
+{
+  background-color:#f68123 !important;
+}
+.bg-background01
+{
+  background-color: #261e36 !important;
+}
+.mb-40
+{
+  margin:2em !important;
+}
+.bg-white01
+{
+  background-color: #ffffff !important;
+}
+.banner_section
+{
+  background-image: url(../public/images/bg_calsi.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  height:10vw;
+  z-index: 1;
+  width:100%;
+}
